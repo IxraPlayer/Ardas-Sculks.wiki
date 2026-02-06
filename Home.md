@@ -1,4 +1,4 @@
-# Arda's Sculks: Official Technical Documentation and Encyclopedia
+# Arda's Sculks
 
 ## 1. Project Overview
 Arda's Sculks is a comprehensive expansion for the Deep Dark ecosystem. It introduces a high-tier progression system beyond Netherite, a new dimension (The Ancient World), and complex entity AI with skeletal animations powered by Geckolib. This documentation covers all gameplay mechanics, technical entity data, and material sciences.
