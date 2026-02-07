@@ -1,1 +1,1 @@
-.
+# Welcome to Arda's Sculks' wiki page. You can navigate through the pages on the right to find the information you need.
