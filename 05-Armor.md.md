@@ -23,15 +23,16 @@ Complete guide to armor sets, protection values, and special abilities.
 
 | Piece | Protection | Toughness | Durability | Armor Points |
 |-------|------------|-----------|------------|--------------|
-| **Sculkerite Helmet** | **3** | **2** | **495** | 3 |
-| **<ins>Sculkerite Chestplate</ins>** | **8** | **2** | **720** | 8 |
-| **Sculkerite Leggings** | **6** | **2** | **675** | 6 |
-| **Sculkerite Boots** | **3** | **2** | **585** | 3 |
+| **Sculkerite Helmet** | **5** | **4** | **616** | 5 |
+| **<ins>Sculkerite Chestplate</ins>** | **10** | **4** | **896** | 10 |
+| **Sculkerite Leggings** | **8** | **4** | **840** | 8 |
+| **Sculkerite Boots** | **4** | **4** | **728** | 4 |
 
 **Full Set Stats**:
-- **<ins>Total Armor Points</ins>**: **20**
-- **<ins>Total Toughness</ins>**: **8**
-- **<ins>Total Durability</ins>**: **2475 uses**
+- **<ins>Total Armor Points</ins>**: **27**
+- **<ins>Toughness (per piece)</ins>**: **4**
+- **<ins>Total Durability</ins>**: **3080 uses**
+- **Knockback Resistance**: 0.2 per piece
 
 **Special Features**:
 - High durability
@@ -57,15 +58,16 @@ Complete guide to armor sets, protection values, and special abilities.
 
 | Piece | Protection | Toughness | Durability | Armor Points | Special Abilities |
 |-------|------------|-----------|------------|--------------|-------------------|
-| **Warden Helmet** | **3** | **3** | **555** | 3 | **<ins>Sonic Boom, Warden Feelings</ins>** |
-| **<ins>Warden Chestplate</ins>** | **8** | **3** | **800** | 8 | Sonic Boom, Warden Feelings |
-| **Warden Leggings** | **6** | **3** | **750** | 6 | Sonic Boom, Warden Feelings |
-| **Warden Boots** | **3** | **3** | **650** | 3 | Sonic Boom, Warden Feelings |
+| **Warden Helmet** | **5** | **4** | **935** | 5 | **<ins>Sonic Boom, Warden Feelings</ins>** |
+| **<ins>Warden Chestplate</ins>** | **10** | **4** | **1360** | 10 | Sonic Boom, Warden Feelings |
+| **Warden Leggings** | **8** | **4** | **1275** | 8 | Sonic Boom, Warden Feelings |
+| **Warden Boots** | **4** | **4** | **1105** | 4 | Sonic Boom, Warden Feelings |
 
 **Full Set Stats**:
-- **<ins>Total Armor Points</ins>**: **20**
-- **<ins>Total Toughness</ins>**: **12**
-- **<ins>Total Durability</ins>**: **2755 uses**
+- **<ins>Total Armor Points</ins>**: **27**
+- **<ins>Toughness (per piece)</ins>**: **4**
+- **<ins>Total Durability</ins>**: **4675 uses**
+- **Knockback Resistance**: 0.2 per piece
 
 **Special Features**:
 - **<ins>Special Abilities</ins>** (Requires full set)
@@ -124,9 +126,9 @@ When wearing complete Warden armor:
 
 | Property | Value |
 |----------|-------|
-| **<ins>Damage</ins>** | **15-20** |
-| **<ins>Range</ins>** | **15 blocks** |
-| **<ins>Cooldown</ins>** | **30 seconds** |
+| **<ins>Damage</ins>** | **5 per pulse × 5 pulses** (25 max) |
+| **<ins>Range</ins>** | **5 blocks** |
+| **<ins>Cooldown</ins>** | **60 seconds** |
 | **<ins>Bypasses Armor</ins>** | **Yes** |
 | **Sound Effect** | Warden sonic boom sound |
 | **Visual** | Sonic wave particles |
@@ -148,17 +150,24 @@ When wearing complete Warden armor:
 
 | Property | Value |
 |----------|-------|
-| **Effect** | **<ins>Darkness aura + Fear</ins>** |
-| **<ins>Range</ins>** | **10 block radius** |
-| **Duration** | **15 seconds** |
-| **<ins>Cooldown</ins>** | **45 seconds** |
-| **Affects** | All nearby enemies |
+| **Effect** | **<ins>Warden Power + buffs/debuffs</ins>** |
+| **<ins>Range</ins>** | **50 block radius** |
+| **Duration** | **30 seconds** (Warden Power) |
+| **<ins>Cooldown</ins>** | **125 seconds** |
+| **Affects** | Player (buffs after 5s) + nearby enemies (Glowing) |
 
-**Effects on Enemies**:
-- **Darkness** (30 seconds)
-- **Slowness II** (15 seconds)
-- **Weakness I** (10 seconds)
-- **Fear** status (flee behavior)
+**Effects on Player (immediately)**:
+- **Blindness VI** (5 seconds)
+- **Nausea VI** (5 seconds)
+- **Darkness VI** (5 seconds)
+- **Slowness VI** (5 seconds)
+- **Weakness VI** (5 seconds)
+
+**After 5 seconds (combat buffs)**:
+- **Haste II** (25 seconds)
+- **Strength III** (25 seconds)
+- **Speed II** (25 seconds)
+- **Regeneration III** (25 seconds)
 
 **Usage Tips**:
 - Crowd control
@@ -191,8 +200,8 @@ When wearing complete Warden armor:
 - Particle effects when active
 
 **Cooldown Times**:
-- **<ins>Sonic Boom</ins>**: **30 seconds**
-- **<ins>Warden Feelings</ins>**: **45 seconds**
+- **<ins>Sonic Boom</ins>**: **60 seconds**
+- **<ins>Warden Feelings</ins>**: **125 seconds**
 - Reduced by 25% with full enchantments
 
 ### Ability Restrictions
@@ -261,8 +270,8 @@ When wearing complete Warden armor:
 | Iron | 2 | 6 | 5 | 2 | 15 | 0 |
 | Diamond | 3 | 8 | 6 | 3 | 20 | 2 |
 | Netherite | 3 | 8 | 6 | 3 | 20 | 3 |
-| **<ins>Sculkerite</ins>** | **3** | **8** | **6** | **3** | **20** | **8** |
-| **<ins>Warden</ins>** | **3** | **8** | **6** | **3** | **20** | **12** |
+| **<ins>Sculkerite</ins>** | **5** | **10** | **8** | **4** | **27** | **4** |
+| **<ins>Warden</ins>** | **5** | **10** | **8** | **4** | **27** | **4** |
 
 ### Durability Comparison
 
@@ -271,8 +280,8 @@ When wearing complete Warden armor:
 | Iron | 165 | 240 | 225 | 195 | 825 |
 | Diamond | 363 | 528 | 495 | 429 | 1815 |
 | Netherite | 407 | 592 | 555 | 481 | 2035 |
-| **<ins>Sculkerite</ins>** | **495** | **720** | **675** | **585** | **2475** |
-| **<ins>Warden</ins>** | **555** | **800** | **750** | **650** | **2755** |
+| **<ins>Sculkerite</ins>** | **616** | **896** | **840** | **728** | **3080** |
+| **<ins>Warden</ins>** | **935** | **1360** | **1275** | **1105** | **4675** |
 
 ### Protection Effectiveness
 
