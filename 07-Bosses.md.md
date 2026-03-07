@@ -22,11 +22,11 @@ Epic boss encounters, mechanics, strategies, and rewards.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **200 HP** (100 hearts) |
-| **<ins>Damage</ins>** | **15-20** (Melee), **10-15** (Ranged) |
-| **<ins>Armor</ins>** | **12** |
+| **<ins>Health</ins>** | **780 HP** (390 hearts) |
+| **<ins>Damage</ins>** | **12** (Melee) |
+| **<ins>Armor</ins>** | **9.6** |
 | **Armor Toughness** | **6** |
-| **Movement Speed** | 0.28 |
+| **Movement Speed** | 0.3 |
 | **Attack Speed** | 1.8 seconds |
 | **<ins>Knockback Resistance</ins>** | **100%** |
 | **XP Drop** | **100 XP** |
@@ -84,13 +84,13 @@ Epic boss encounters, mechanics, strategies, and rewards.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **150 HP** (75 hearts) |
-| **<ins>Damage</ins>** | **12-18** (Melee), **8-12** (Ranged) |
-| **Armor** | **8** |
+| **<ins>Health</ins>** | **740 HP** (370 hearts) |
+| **<ins>Damage</ins>** | **7** (Melee) |
+| **Armor** | **4.4** |
 | **Armor Toughness** | **4** |
-| **<ins>Movement Speed</ins>** | **0.35** (Very fast) |
+| **<ins>Movement Speed</ins>** | **0.4** (Very fast) |
 | **Attack Speed** | **1.2 seconds** (Fast) |
-| **Knockback Resistance** | 60% |
+| **Knockback Resistance** | 100% (Immune) |
 | **XP Drop** | **75 XP** |
 
 **Special Mechanics**:
@@ -118,11 +118,8 @@ Epic boss encounters, mechanics, strategies, and rewards.
 - **Summons Shadow Minions**
 
 **Drops**:
-- **<ins>Shadow Blade</ins>** (Rare weapon)
-- **Sculk Piece** (5-8)
-- **Golden Sculk Piece** (1-3)
-- **Shadow Essence** (2-3)
-- Sculk Crystal (2-4)
+- **<ins>Sculkerite Long Sword</ins>** (1, **guaranteed**)
+- **<ins>Deep Dark Upgrade Template</ins>** (1, **guaranteed**)
 
 **Combat Strategy**:
 1. **Visibility**: Use **<ins>splash potions of glowing</ins>**
@@ -140,9 +137,9 @@ Epic boss encounters, mechanics, strategies, and rewards.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **500 HP** (250 hearts) |
-| **<ins>Damage</ins>** | **30-45** (Melee), **25-35** (Sonic Boom) |
-| **<ins>Armor</ins>** | **15** |
+| **<ins>Health</ins>** | **920 HP** (460 hearts) |
+| **<ins>Damage</ins>** | **9** (Melee) |
+| **<ins>Armor</ins>** | **8.8** |
 | **<ins>Armor Toughness</ins>** | **10** |
 | **Movement Speed** | 0.30 |
 | **Attack Speed** | 2.0 seconds |
@@ -165,12 +162,9 @@ Epic boss encounters, mechanics, strategies, and rewards.
 - **Enrages at 25% HP** (increased damage and speed)
 
 **Drops**:
-- **<ins>Radioactive Sculk</ins>** (4-8)
-- **<ins>Golden Sculk Piece</ins>** (4-6)
-- **<ins>Radioactive Core</ins>** (1, guaranteed)
-- **Warden Bone** (3-5)
-- **<ins>Legendary loot</ins>** (Warden armor pieces, enchanted items)
-- Warden upgrade materials
+- **<ins>Radioactive Sculk Piece</ins>** (5-18)
+- **<ins>Radioactive Sculk Sensor Part</ins>** (5-15)
+- **Radioactive Warden Claws** (5-8)
 
 **Combat Strategy**:
 1. **Preparation**: **<ins>Full Warden Armor MANDATORY</ins>**, Totem of Undying, Golden Apples
@@ -290,28 +284,19 @@ All bosses have **<ins>multiple phases</ins>** based on health:
 
 ### Boss-Exclusive Items
 
-| Boss | Guaranteed Drop | Special Loot |
-|------|----------------|--------------|
-| **<ins>Sculk Golem</ins>** | **Sculk Golem Core** | Enchanted books, Diamonds |
-| **<ins>Shadow Hunter</ins>** | **Shadow Essence** | **Shadow Blade** (25%) |
-| **<ins>Radioactive Warden</ins>** | **Radioactive Core** | **Warden Armor Pieces**, Legendary items |
-
-### Material Drops
-
-| Material | Sculk Golem | Shadow Hunter | Radioactive Warden |
-|----------|-------------|---------------|-------------------|
-| **Sculk Crystal** | 3-5 | 2-4 | 0 |
-| **<ins>Golden Sculk Piece</ins>** | **2-4** | **1-3** | **4-6** |
-| **Warden Bone** | 1-2 (75%) | 0 | **3-5** (100%) |
-| **Sculk Piece** | 0 | 5-8 | 0 |
+| Boss | Drops |
+|------|-------|
+| **<ins>Sculk Golem</ins>** | Unknown (no loot table found in source) |
+| **<ins>Shadow Hunter</ins>** | **Sculkerite Long Sword** (guaranteed) + **Deep Dark Upgrade Template** (guaranteed) |
+| **<ins>Radioactive Warden</ins>** | **Radioactive Sculk Piece** (5-18) + **Radioactive Sensor Part** (5-15) + **Radioactive Warden Claws** (5-8) |
 
 ### Experience Rewards
 
-| Boss | XP Drop | Hearts | Difficulty |
-|------|---------|--------|------------|
-| **Sculk Golem** | **100 XP** | 100 | Boss |
-| **Shadow Hunter** | **75 XP** | 75 | Boss |
-| **<ins>Radioactive Warden</ins>** | **250 XP** | 250 | **Elite Boss** |
+| Boss | Hearts | Difficulty |
+|------|--------|------------|
+| **Sculk Golem** | 390 | Boss |
+| **Shadow Hunter** | 370 | Boss |
+| **<ins>Radioactive Warden</ins>** | 460 | **Elite Boss** |
 
 ---
 
@@ -321,9 +306,9 @@ All bosses have **<ins>multiple phases</ins>** based on health:
 
 | Boss | Health | Damage | Mechanics | Overall Difficulty |
 |------|--------|--------|-----------|-------------------|
-| **Sculk Golem** | 200 HP | 15-20 | Medium | **7/10** |
-| **Shadow Hunter** | 150 HP | 12-18 | Complex | **8/10** |
-| **<ins>Radioactive Warden</ins>** | **500 HP** | **30-45** | **Extreme** | **10/10** |
+| **Sculk Golem** | 780 HP | 12 | Medium | **7/10** |
+| **Shadow Hunter** | 740 HP | 7 | Complex | **8/10** |
+| **<ins>Radioactive Warden</ins>** | **920 HP** | **9** | **Extreme** | **10/10** |
 
 ### Recommended Progression
 
@@ -336,7 +321,7 @@ All bosses have **<ins>multiple phases</ins>** based on health:
 <div align="center">
 
 **Total Bosses**: **3**  
-**Health Range**: **150-500 HP**  
+**Health Range**: **740-920 HP**  
 **Difficulty**: **Boss to Elite Boss**
 
 **Prepare well before challenging!**
