@@ -4,15 +4,15 @@ Version history for Arda's Sculks.
 
 ---
 
-## Version 1.4.3.4.2
+## Version 1.4.3.5
 
 **Current Version** (NeoForge 1.21.1)
 
 ### Features
-- 253 blocks
-- 109 items
-- 12 entities
-- 5 biomes
+- 246 blocks
+- 93 items
+- 13 entities
+- 8 biomes
 - 2 armor sets
 - 3 bosses
 - **<ins>Warden Armor abilities</ins>**
