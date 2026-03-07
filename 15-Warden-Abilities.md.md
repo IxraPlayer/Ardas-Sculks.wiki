@@ -12,9 +12,9 @@ Sonic Boom & Warden Feelings detailed guide.
 | Property | Value |
 |----------|-------|
 | **<ins>Activation</ins>** | **Sneak + V** (default) |
-| **<ins>Damage</ins>** | **15-20** |
-| **<ins>Range</ins>** | **15 blocks** |
-| **<ins>Cooldown</ins>** | **30 seconds** |
+| **<ins>Damage</ins>** | **5 per pulse × 5 pulses** (25 max) |
+| **<ins>Range</ins>** | **5 blocks** (1 pulse per block) |
+| **<ins>Cooldown</ins>** | **60 seconds** |
 | **Bypasses** | **Armor, shields** |
 
 ### Mechanics
@@ -41,16 +41,27 @@ Sonic Boom & Warden Feelings detailed guide.
 | Property | Value |
 |----------|-------|
 | **<ins>Activation</ins>** | **Sneak + B** (default) |
-| **Effect** | **Darkness + Fear** |
-| **<ins>Range</ins>** | **10 block radius** |
-| **<ins>Duration</ins>** | **15 seconds** |
-| **<ins>Cooldown</ins>** | **45 seconds** |
+| **Effect** | **Warden Power + buffs/debuffs** |
+| **<ins>Range</ins>** | **50 block radius** |
+| **<ins>Duration</ins>** | **30 seconds** (Warden Power) |
+| **<ins>Cooldown</ins>** | **125 seconds** |
 
-### Effects on Enemies
-- **<ins>Darkness</ins>** (30 seconds)
-- **Slowness II** (15 seconds)
-- **Weakness I** (10 seconds)
-- **Fear** status (flee behavior)
+### Effects on Player (immediately)
+- **Warden Power** (30 seconds)
+- **Blindness VI** (5 seconds)
+- **Nausea VI** (5 seconds)
+- **Darkness VI** (5 seconds)
+- **Slowness VI** (5 seconds)
+- **Weakness VI** (5 seconds)
+
+### Effects on Player (after 5 seconds)
+- **Haste II** (25 seconds)
+- **Strength III** (25 seconds)
+- **Speed II** (25 seconds)
+- **Regeneration III** (25 seconds)
+
+### Effects on Nearby Entities
+- **Glowing VI** (5 seconds) — all entities within 50 blocks
 
 ### Best Uses
 1. **Crowd control**
@@ -88,8 +99,8 @@ Sonic Boom & Warden Feelings detailed guide.
 ## Cooldown Management
 
 **Timing**:
-- Sonic Boom: **30s**
-- Warden Feelings: **45s**
+- Sonic Boom: **60s**
+- Warden Feelings: **125s**
 
 **Tips**:
 - Don't waste on single weak enemies
