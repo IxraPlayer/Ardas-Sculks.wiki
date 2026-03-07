@@ -23,11 +23,11 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Tool | Attack Damage | Attack Speed | Durability | Mining Speed |
 |------|---------------|--------------|------------|--------------|
-| **Sculk Plank Sword** | **4** | 1.6 | **85** | - |
-| **<ins>Sculk Plank Pickaxe</ins>** | 2 | 1.2 | 85 | **3.0x** |
-| **Sculk Plank Axe** | 7 | 0.8 | 85 | 3.0x |
-| **Sculk Plank Shovel** | 1.5 | 1.0 | 85 | 3.0x |
-| **Sculk Plank Hoe** | 0 | 1.0 | 85 | - |
+| **Sculk Plank Sword** | **6** | 2.0 | **250** | - |
+| **<ins>Sculk Plank Pickaxe</ins>** | 4 | 1.0 | 250 | **6.0** |
+| **Sculk Plank Axe** | 9 | 1.0 | 250 | 6.0 |
+| **Sculk Plank Shovel** | 5 | 1.0 | 250 | 6.0 |
+| **Sculk Plank Hoe** | 1 | 3.0 | 250 | - |
 
 **Special**: **<ins>Non-flammable</ins>**, early game tools  
 **Crafting**: Sculk Planks + Sculk Planks Stick
@@ -40,11 +40,11 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Tool | Attack Damage | Attack Speed | Durability | Mining Speed |
 |------|---------------|--------------|------------|--------------|
-| **Black Birch Planks Sword** | 4 | 1.6 | 59 | - |
-| **Black Birch Planks Pickaxe** | 2 | 1.2 | 59 | 2.0x |
-| **Black Birch Planks Axe** | 7 | 0.8 | 59 | 2.0x |
-| **Black Birch Planks Shovel** | 1.5 | 1.0 | 59 | 2.0x |
-| **Black Birch Planks Hoe** | 0 | 1.0 | 59 | - |
+| **Black Birch Planks Sword** | 6 | 2.0 | 250 | - |
+| **Black Birch Planks Pickaxe** | 4 | 1.0 | 250 | 6.0 |
+| **Black Birch Planks Axe** | 9 | 1.0 | 250 | 6.0 |
+| **Black Birch Planks Shovel** | 5 | 1.0 | 250 | 6.0 |
+| **Black Birch Planks Hoe** | 1 | 3.0 | 250 | - |
 
 ---
 
@@ -54,11 +54,11 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Tool | Attack Damage | Attack Speed | Durability | Mining Speed |
 |------|---------------|--------------|------------|--------------|
-| **Wisterya Wooden Sword** | 4 | 1.6 | 59 | - |
-| **Wisterya Wooden Pickaxe** | 2 | 1.2 | 59 | 2.0x |
-| **Wisterya Wooden Axe** | 7 | 0.8 | 59 | 2.0x |
-| **Wisterya Wooden Shovel** | 1.5 | 1.0 | 59 | 2.0x |
-| **Wisterya Wooden Hoe** | 0 | 1.0 | 59 | - |
+| **Wisterya Wooden Sword** | 6 | 2.0 | 250 | - |
+| **Wisterya Wooden Pickaxe** | 4 | 1.0 | 250 | 6.0 |
+| **Wisterya Wooden Axe** | 9 | 1.0 | 250 | 6.0 |
+| **Wisterya Wooden Shovel** | 5 | 1.0 | 250 | 6.0 |
+| **Wisterya Wooden Hoe** | 1 | 3.0 | 250 | - |
 
 ---
 
@@ -68,11 +68,11 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Tool | Attack Damage | Attack Speed | Durability | Special Effect |
 |------|---------------|--------------|------------|----------------|
-| **Radioactive Balsa Wooden Sword** | 4 | 1.6 | 59 | **Glow in dark** |
-| **Radioactive Balsa Wooden Pickaxe** | 2 | 1.2 | 59 | Glow in dark |
-| **Radioactive Balsa Wooden Axe** | 7 | 0.8 | 59 | Glow in dark |
-| **Radioactive Balsa Wooden Shovel** | 1.5 | 1.0 | 59 | Glow in dark |
-| **Radioactive Balsa Wooden Hoe** | 0 | 1.0 | 59 | Glow in dark |
+| **Radioactive Balsa Wooden Sword** | 6 | 2.0 | 250 | **Glow in dark** |
+| **Radioactive Balsa Wooden Pickaxe** | 4 | 1.0 | 250 | Glow in dark |
+| **Radioactive Balsa Wooden Axe** | 9 | 1.0 | 250 | Glow in dark |
+| **Radioactive Balsa Wooden Shovel** | 5 | 1.0 | 250 | Glow in dark |
+| **Radioactive Balsa Wooden Hoe** | 1 | 3.0 | 250 | Glow in dark |
 
 **Special**: Emit particles, visible in darkness  
 **Warning**: May cause slight radiation effect
@@ -85,14 +85,14 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Tool | Attack Damage | Attack Speed | Durability | Mining Speed | Harvest Level |
 |------|---------------|--------------|------------|--------------|---------------|
-| **<ins>Sculkerite Sword</ins>** | **7** | 1.6 | **1850** | - | - |
-| **<ins>Sculkerite Pickaxe</ins>** | 5 | 1.2 | **1850** | **8.0x** | Diamond+ |
-| **<ins>Sculkerite Axe</ins>** | 9 | 1.0 | 1850 | 8.0x | Diamond+ |
-| **<ins>Sculkerite Shovel</ins>** | 5.5 | 1.0 | 1850 | 8.0x | Diamond+ |
-| **<ins>Sculkerite Hoe</ins>** | 0 | 4.0 | 1850 | - | - |
+| **<ins>Sculkerite Sword</ins>** | **9.6** | 1.4 | **3025** | - | - |
+| **<ins>Sculkerite Pickaxe</ins>** | 8 | 1.0 | **3025** | **11.0** | Diamond+ |
+| **<ins>Sculkerite Axe</ins>** | 12 | 1.0 | 3025 | 11.0 | Diamond+ |
+| **<ins>Sculkerite Shovel</ins>** | 5 | 1.0 | 3025 | 11.0 | Diamond+ |
+| **<ins>Sculkerite Hoe</ins>** | 2 | 1.0 | 3050 | - | - |
 
 **Special Features**:
-- **<ins>High durability (1850 uses)</ins>**
+- **<ins>High durability (3025 uses)</ins>**
 - Fast mining speed
 - Enchantable
 - Repairable with Sculkerite Ingots
@@ -105,10 +105,10 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Property | Value |
 |----------|-------|
-| **<ins>Attack Damage</ins>** | **8** |
-| **Attack Speed** | 1.2 |
-| **<ins>Durability</ins>** | **2200** |
-| **<ins>Mining Speed</ins>** | **9.0x** |
+| **<ins>Attack Damage</ins>** | **12.8** |
+| **Attack Speed** | 1.4 |
+| **<ins>Durability</ins>** | **7082** |
+| **<ins>Mining Speed</ins>** | **12.5** |
 | **Tool Types** | Pickaxe + Axe + Shovel |
 
 **<ins>Special Effect</ins>**: Inflicts **Darkness & Slowness** on enemies
@@ -127,10 +127,10 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Sword | Damage | Speed | Durability | Special Effect | Tier |
 |-------|--------|-------|------------|----------------|------|
-| **Sculk Plank Sword** | 4 | 1.6 | 85 | - | Early |
-| **Sculkerite Sword** | **7** | 1.6 | **1850** | - | Mid |
-| **<ins>Sculkerite Long Sword</ins>** | **9** | 1.4 | **2000** | Extended reach | Late |
-| **<ins>Warden Sword</ins>** | **12** | 1.8 | **2500** | Warden power | Endgame |
+| **Sculk Plank Sword** | 6 | 2.0 | 250 | - | Early |
+| **Sculkerite Sword** | **9.6** | 1.4 | **3025** | - | Mid |
+| **<ins>Sculkerite Long Sword</ins>** | **14.8** | 1.6 | **3525** | Extended reach | Late |
+| **<ins>Warden Sword</ins>** | **17.2** | 0.7 | **3525** | Warden power | Endgame |
 
 ### Bows
 
@@ -139,7 +139,7 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 | Property | Value |
 |----------|-------|
 | **<ins>Damage</ins>** | **1.5x** vanilla bow |
-| **Durability** | 500 |
+| **Durability** | 72000 |
 | **Arrow Velocity** | Fast |
 | **Special** | Works with **Sculk Arrows** |
 
@@ -164,8 +164,9 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 | Property | Value |
 |----------|-------|
 | **Type** | Special Weapon |
-| **<ins>Damage</ins>** | **10** |
-| **<ins>Durability</ins>** | **3000** |
+| **<ins>Damage</ins>** | **8.2** |
+| **Attack Speed** | 1.8 |
+| **<ins>Durability</ins>** | **2500** |
 | **<ins>Special Ability</ins>** | **Warden's Powers** |
 
 **Description**: "Arms with Warden's powers"
@@ -181,7 +182,8 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Property | Value |
 |----------|-------|
-| **Damage** | **8** |
+| **Damage** | **7.2** |
+| **Attack Speed** | 1.8 |
 | **Durability** | 2000 |
 | **Effect** | Radiation damage |
 | **Light Level** | Emits **10** |
@@ -293,30 +295,30 @@ Complete guide to all weapons, tools, materials, and consumables in Arda's Sculk
 
 | Material | Speed Multiplier | Best For |
 |----------|------------------|----------|
-| Sculk Planks | **3.0x** | Early game, **non-flammable** |
-| Wood Variants | 2.0x | Standard early game |
-| **<ins>Sculkerite</ins>** | **8.0x** | Mid-late game mining |
-| **<ins>Sculkerite Paxel</ins>** | **9.0x** | All-purpose mining |
+| Sculk Planks | **6.0** | Early game, **non-flammable** |
+| Wood Variants | 6.0 | Standard early game |
+| **<ins>Sculkerite</ins>** | **11.0** | Mid-late game mining |
+| **<ins>Sculkerite Paxel</ins>** | **12.5** | All-purpose mining |
 
 ### Durability Comparison
 
 | Material | Durability | Cost Efficiency |
 |----------|------------|-----------------|
-| Wood | 59 | Low |
-| Sculk Planks | **85** | Medium |
-| **<ins>Sculkerite</ins>** | **1850** | High |
-| **<ins>Sculkerite Paxel</ins>** | **2200** | Very High |
-| **<ins>Warden Sword</ins>** | **2500** | Endgame |
+| Wood | 250 | Low |
+| Sculk Planks | **250** | Medium |
+| **<ins>Sculkerite</ins>** | **3025** | High |
+| **<ins>Sculkerite Paxel</ins>** | **7082** | Very High |
+| **<ins>Warden Sword</ins>** | **3525** | Endgame |
 
 ### Damage Comparison
 
 | Weapon | Damage | DPS | Special |
 |--------|--------|-----|---------|
-| Wooden Swords | 4 | 6.4 | - |
-| **<ins>Sculkerite Sword</ins>** | **7** | **11.2** | - |
-| **<ins>Sculkerite Long Sword</ins>** | **9** | **12.6** | Extended reach |
-| **<ins>Golden Sculk Arms</ins>** | **10** | Variable | Warden powers |
-| **<ins>Warden Sword</ins>** | **12** | **21.6** | Highest damage |
+| Wooden Swords | 6 | 12.0 | - |
+| **<ins>Sculkerite Sword</ins>** | **9.6** | **13.4** | - |
+| **<ins>Sculkerite Long Sword</ins>** | **14.8** | **23.7** | Extended reach |
+| **<ins>Golden Sculk Arms</ins>** | **8.2** | Variable | Warden powers |
+| **<ins>Warden Sword</ins>** | **17.2** | **12.0** | Highest damage |
 
 ---
 
