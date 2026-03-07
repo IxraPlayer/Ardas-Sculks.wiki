@@ -7,8 +7,9 @@ Unique items and their uses.
 ## Golden Sculk Arms
 
 **Type**: Special Weapon  
-**<ins>Damage</ins>**: **10**  
-**<ins>Durability</ins>**: **3000**
+**<ins>Damage</ins>**: **8.2**  
+**Attack Speed**: **1.8**  
+**<ins>Durability</ins>**: **2500**
 
 **Special Ability**: Warden's Powers
 - Sonic Boom-like attack
@@ -19,11 +20,13 @@ Unique items and their uses.
 
 ## Radioactive Sculk Arm
 
-**Damage**: **8**  
+**Damage**: **7.2**  
+**Attack Speed**: **1.8**  
+**Durability**: **2000**  
 **Light Level**: **10**
 
-**Effects**:
-- Radiation damage on hit
+**Effects on hit**:
+- **Poison II** (4 seconds)
 - Glows in darkness
 - Unique particle effects
 
@@ -51,16 +54,16 @@ Unique items and their uses.
 ## Consumables
 
 ### Sculk Resin Apple
-**Hunger**: 4  
-**Effects**: **<ins>Regeneration + Absorption</ins>**
+**Hunger**: 2 (saturation 0.2)  
+**Effect on eat**: **<ins>Health Boost I</ins>** (23 seconds)
 
 ### Sweet Pale Cake
-**Hunger**: 2  
-**Quick snack**
+**Hunger**: 8 (saturation 0.8)  
+**Quick snack** — best food in mod
 
 ### Creaking Cookie
-**Hunger**: 2  
-**Effect**: Speed boost
+**Hunger**: 2 (saturation 0.1)  
+**Always edible**
 
 ---
 
