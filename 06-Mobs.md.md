@@ -23,10 +23,10 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **20 HP** (10 hearts) |
-| **<ins>Damage</ins>** | **4-6** (melee), **3-5** (ranged) |
-| **Armor** | 2 |
-| **Movement Speed** | 0.25 |
+| **<ins>Health</ins>** | **16 HP** (8 hearts) |
+| **<ins>Damage</ins>** | **3** (melee) |
+| **Armor** | 0 |
+| **Movement Speed** | 0.3 |
 | **Attack Speed** | 1.2 seconds |
 | **Knockback Resistance** | 0% |
 | **XP Drop** | 5 XP |
@@ -39,10 +39,9 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 - Accurate shots from 15 blocks
 
 **Drops**:
-- Bones (0-2)
-- Arrows (0-2)
-- **<ins>Sculk Piece</ins>** (Rare, 15%)
-- **Sculk Bow** (Very Rare, 2.5%, when killed by player)
+- Bones (1-5, common — 85% weight)
+- **Warden Claws** (1-2, uncommon — 10% weight)
+- **<ins>Sculk Bow</ins>** (1, rare — 5% weight)
 
 **Combat Tips**:
 - Shield blocks arrows
@@ -59,11 +58,10 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **20 HP** (10 hearts) |
-| **<ins>Explosion Power</ins>** | **3.5** (larger than normal) |
+| **<ins>Health</ins>** | **10 HP** (5 hearts) | | **3.5** (larger than normal) |
 | **Explosion Radius** | 4 blocks |
 | **Fuse Time** | **1.5 seconds** |
-| **Movement Speed** | 0.25 |
+| **Movement Speed** | 0.3 |
 | **Knockback Resistance** | 0% |
 | **XP Drop** | 5 XP |
 
@@ -75,10 +73,10 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 - Drops head if killed by charged creeper
 
 **Drops**:
-- Gunpowder (0-2)
-- **<ins>Sculk Piece</ins>** (Common, 35%)
-- TNT (Rare, 5%, when killed without explosion)
-- Music Disc (Very Rare, if killed by skeleton)
+- Gunpowder (1-2)
+- Sculk Piece (1-3)
+- Sculk Sensor Part (1-2)
+- Warden Claws (1)
 
 **Special**:
 - Can be charged by lightning
@@ -102,11 +100,11 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 | Stat | Value |
 |------|-------|
 | **<ins>Health</ins>** | **40 HP** (20 hearts) |
-| **<ins>Damage</ins>** | **7-10** (Easy-Hard) |
+| **<ins>Damage</ins>** | **3** |
 | **Movement Speed** | **0.30** (Faster than player) |
 | **Teleport Range** | 32 blocks |
 | **Attack Speed** | Fast |
-| **Knockback Resistance** | 10% |
+| **Knockback Resistance** | 0% |
 | **XP Drop** | 5 XP |
 
 **Behavior**:
@@ -118,9 +116,10 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 - Melee only attacker
 
 **Drops**:
-- Ender Pearl (0-1, 50% drop rate)
-- **<ins>Sculk Piece</ins>** (Common, 40%)
-- **Sculk Crystal** (Rare, 10%)
+- Ender Pearl (1-2)
+- Sculk Piece (1-2)
+- Sculk Sensor Part (1-2)
+- Warden Claws (1-2)
 
 **Unique Abilities**:
 - Teleportation dodge
@@ -143,11 +142,11 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **25 HP** (12.5 hearts) |
-| **<ins>Damage</ins>** | **6-8** |
-| **Movement Speed** | 0.28 |
+| **<ins>Health</ins>** | **55 HP** (27.5 hearts) |
+| **<ins>Damage</ins>** | **8** |
+| **Movement Speed** | 0.2 |
 | **Attack Speed** | 1.0 seconds |
-| **Knockback Resistance** | 15% |
+| **Knockback Resistance** | 100% (Immune) |
 | **XP Drop** | 7 XP |
 
 **Behavior**:
@@ -177,18 +176,18 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value (Large) |
 |------|---------------|
-| **<ins>Health</ins>** | **16 HP** (8 hearts) |
-| **<ins>Damage</ins>** | **4-6** |
-| **<ins>Movement Speed</ins>** | **0.35** (Very fast) |
+| **<ins>Health</ins>** | **14 HP** (7 hearts) |
+| **<ins>Damage</ins>** | **1** |
+| **<ins>Movement Speed</ins>** | **0.3** |
 | **Jump Height** | 2 blocks |
 | **Attack Speed** | **0.5 seconds** (Very fast) |
 | **Knockback Resistance** | 0% |
 | **XP Drop** | 4 XP |
 
 **Size Variants**:
-- **Tiny**: 4 HP, 1-2 damage
+- **Tiny**: 5 HP, 1 damage
 - **Small**: 8 HP, 2-4 damage
-- **Large**: 16 HP, 4-6 damage
+- **Large**: 14 HP, 1 damage
 
 **Behavior**:
 - **<ins>Extremely fast movement</ins>**
@@ -218,11 +217,11 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **30 HP** (15 hearts) |
-| **<ins>Damage</ins>** | **5-7** |
-| **Movement Speed** | 0.23 (Flying) |
+| **<ins>Health</ins>** | **10 HP** (5 hearts) |
+| **<ins>Damage</ins>** | **3** |
+| **Movement Speed** | 0.2 (Flying) |
 | **Attack Speed** | 1.5 seconds |
-| **Knockback Resistance** | 50% |
+| **Knockback Resistance** | 0% |
 | **XP Drop** | 10 XP |
 
 **Behavior**:
@@ -233,10 +232,7 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 - Phases through walls
 
 **Drops**:
-- Phantom Membrane (0-1)
-- **<ins>Sculk Piece</ins>** (Common, 45%)
-- **Sculk Crystal** (Rare, 15%)
-- Ghost Essence (Very Rare, 5%)
+- No loot table defined in source
 
 **Special Abilities**:
 - Flight
@@ -264,7 +260,8 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 |------|-------|
 | **<ins>Health</ins>** | **10 HP** (5 hearts) |
 | **Damage** | 2 |
-| **Movement Speed** | 0.30 |
+| **Armor** | 0.2 |
+| **Movement Speed** | 0.2 |
 | **<ins>Tameable</ins>** | **Yes** (Sweet Berries) |
 
 **Behavior**:
@@ -275,7 +272,9 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 - Hunts small animals
 
 **Drops**:
-- Sculk Piece (15%)
+- Sculk Piece (1)
+- Sculk Sensor Part (1)
+- Warden Claws (1)
 
 ---
 
@@ -288,8 +287,8 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Stat | Value |
 |------|-------|
-| **<ins>Health</ins>** | **3 HP** (1.5 hearts) |
-| **Movement Speed** | 0.40 (In water) |
+| **<ins>Health</ins>** | **10 HP** (5 hearts) |
+| **Movement Speed** | 0.3 (In water) |
 | **Drops** | Sculk Fish item (food) |
 
 **Behavior**:
@@ -309,24 +308,24 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 | Mob | Health (Hearts) | Difficulty |
 |-----|----------------|------------|
-| **Sculk Fish** | **3 HP** (1.5 hearts) | Passive |
+| **Sculk Ghost** | **10 HP** (5 hearts) | Hard |
 | **Sculk Fox** | **10 HP** (5 hearts) | Neutral |
-| **Sculk Skeleton** | **20 HP** (10 hearts) | Easy |
-| **Sculk Creeper** | **20 HP** (10 hearts) | Medium |
-| **Sculk Creaking** | **25 HP** (12.5 hearts) | Medium |
-| **Sculk Ghost** | **30 HP** (15 hearts) | Hard |
+| **Sculk Creeper** | **10 HP** (5 hearts) | Medium |
+| **Sculk Fish** | **10 HP** (5 hearts) | Passive |
+| **Sculk Skeleton** | **16 HP** (8 hearts) | Easy |
 | **<ins>Sculk Enderman</ins>** | **40 HP** (20 hearts) | Hard |
+| **Sculk Creaking** | **55 HP** (27.5 hearts) | Medium |
 
 ### Damage Output
 
-| Mob | Damage (Easy/Normal/Hard) |
-|-----|---------------------------|
-| **Sculk Skeleton** | 3/4/6 |
+| Mob | Damage (Base) |
+|-----|---------------|
+| **Sculk Skeleton** | 3 |
 | **Sculk Creeper** | Explosion: **3.5** blocks |
-| **Sculk Creaking** | 4/6/8 |
-| **Agile Slime** | 2/4/6 |
-| **Sculk Ghost** | 3/5/7 |
-| **<ins>Sculk Enderman</ins>** | **4/7/10** |
+| **Sculk Creaking** | 8 |
+| **Agile Slime** | 1 |
+| **Sculk Ghost** | 3 |
+| **<ins>Sculk Enderman</ins>** | **3** |
 
 ---
 
@@ -334,20 +333,20 @@ Complete guide to all hostile, neutral, and passive mobs in Arda's Sculks.
 
 ### Common Drops
 
-| Item | Dropped By | Chance |
+| Item | Dropped By | Amount |
 |------|------------|--------|
-| **<ins>Sculk Piece</ins>** | All sculk mobs | **15-45%** |
-| **Bones** | Sculk Skeleton | 80% |
-| **Gunpowder** | Sculk Creeper | 75% |
-| **Ender Pearl** | Sculk Enderman | 50% |
+| **<ins>Sculk Piece</ins>** | Creeper, Enderman, Fox | 1-3 |
+| **Sculk Sensor Part** | Creeper, Enderman, Fox | 1-2 |
+| **Warden Claws** | All sculk mobs | 1-2 |
+| **Bones** | Sculk Skeleton | 1-5 |
+| **Gunpowder** | Sculk Creeper | 1-2 |
+| **Ender Pearl** | Sculk Enderman | 1-2 |
 
 ### Rare Drops
 
-| Item | Dropped By | Chance |
-|------|------------|--------|
-| **<ins>Sculk Crystal</ins>** | Enderman, Ghost | **10-15%** |
-| **Sculk Bow** | Sculk Skeleton | 2.5% |
-| **Ghost Essence** | Sculk Ghost | 5% |
+| Item | Dropped By | Notes |
+|------|------------|-------|
+| **<ins>Sculk Bow</ins>** | Sculk Skeleton | 5% weight |
 
 ---
 
